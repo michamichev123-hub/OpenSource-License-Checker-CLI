@@ -1,0 +1,22 @@
+[
+    {
+        "name": "requests",
+        "license": "MIT License"
+    },
+    {
+        "name": "numpy",
+        "license": "BSD 3-Clause 'New' or 'Revised' License"
+    },
+    {
+        "name": "django",
+        "license": "BSD 3-Clause 'New' or 'Revised' License"
+    },
+    {
+        "name": "some-closed-source-lib",
+        "license": "Proprietary License"
+    },
+    {
+        "name": "another-compatible-lib",
+        "license": "Apache License 2.0"
+    }
+]
